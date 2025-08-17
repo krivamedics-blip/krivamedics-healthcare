@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://krivamedics-healthcare.github.io/krivamedics-healthcare/sitemap.xml
